@@ -4,7 +4,7 @@
 ## 软件下载地址
 https://www.feiaci.com/xhl/m3u8Video
 
-## 软件下载小鹅通的教程
-https://blog.csdn.net/weixin_45143156/article/details/152118592
+## 下载小鹅通的教程使用教程
+https://www.feiaci.com/useDoc?active=4
 
 ### 如何您使用了，觉得很好用，欢迎您给个star
